@@ -85,7 +85,7 @@ Aquí se prueban los cambios antes de tocar equipamiento real.
 | [Oxidized](https://github.com/ytti/oxidized) | 3 592 | Backup de configs con histórico en Git |
 | [Batfish](https://github.com/batfish/batfish) | 1 487 | Validar configuraciones **antes** de aplicarlas |
 
-Oxidized y Batfish también caben en el portátil (ver [neteng-workstation](https://github.com/marksato13/neteng-workstation)). En el lab tiene más sentido que corran permanentemente.
+Oxidized y Batfish también caben en el portátil (ver [ninjainfra-estacion-redes](https://github.com/marksato13/ninjainfra-estacion-redes)). En el lab tiene más sentido que corran permanentemente.
 
 ---
 
