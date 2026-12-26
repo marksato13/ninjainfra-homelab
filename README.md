@@ -1,8 +1,10 @@
-# homelab
+# ninjainfra-homelab
 
 > Diseño y documentación de un laboratorio propio de redes y seguridad. Lo que no cabe en un portátil.
 
-Repositorio hermano de **[neteng-workstation](https://github.com/marksato13/neteng-workstation)**, que documenta el entorno de trabajo del día a día. La frontera entre ambos es concreta y medible: **la RAM**.
+> **Tipo de repo:** Lab e investigación, según el estándar de repos de Ninja Tech. Es el laboratorio propio, sin cliente. Es público, así que no lleva direcciones reales, usuarios ni claves.
+
+Repositorio hermano de **[ninjainfra-estacion-redes](https://github.com/marksato13/ninjainfra-estacion-redes)**, que documenta el entorno de trabajo del día a día. La frontera entre ambos es concreta y medible: **la RAM**.
 
 > ⚠️ **Estado: en diseño.** Aquí está la arquitectura planificada y el porqué de cada decisión. No hay infraestructura montada todavía. Los documentos se marcan como `🔜 planificado` o `✅ implementado`, sin fechas inventadas.
 
@@ -64,6 +66,19 @@ El portátil de trabajo es un HP Victus con **15.6 GB de RAM**, de los cuales Do
 | [docs/hardware.md](docs/hardware.md) | 🔜 Requisitos y opciones de equipamiento |
 | [docs/software.md](docs/software.md) | 🔜 Stack por capas y orden de despliegue |
 | [docs/roadmap.md](docs/roadmap.md) | 🔜 Fases, de lo mínimo a lo completo |
+
+---
+
+## Estructura y estado
+
+| Carpeta | Qué guarda | Estado |
+|---|---|---|
+| [docs/](docs/README.md) | Arquitectura, hardware, software y roadmap | Planificado |
+| [diagramas/](diagramas/README.md) | Diagramas de red del lab | Vacía, PENDIENTE |
+
+**Qué hay montado:** nada todavía. El hardware no está comprado, según `docs/hardware.md`.
+
+**Qué falta:** todo lo que marca `docs/roadmap.md`, empezando por la primera fase. PENDIENTE también: los diagramas de `diagramas/`.
 
 ---
 
